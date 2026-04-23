@@ -25,3 +25,32 @@ int main(){
     return 0;
     
 }
+
+// another version 
+
+// #include<iostream>
+// using namespace std;
+
+// template<typename T>
+// T multiply(T a, T b){
+//     return a * b;
+// }
+// int main{
+//     int a;
+//     float b;
+//     cout<<"Enter the value for a: "<<endl;
+//     cin>>a;
+//     cout<<"Enter the value for b: "<<endl;
+//     cin>>b;
+
+//     try{
+//         if(a<0||b<0){
+//             throw "Try with positive number";
+//         }
+//         cout<<"Multiplication of a and b is: "<<multiply<int, float>[a,b]
+//     }
+//     catch(const char* msg){
+//         cout<<"Exception caught: "<<msg << endl;
+//     }
+//     return 0;
+// }
